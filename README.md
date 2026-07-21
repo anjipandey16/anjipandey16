@@ -17,3 +17,5 @@ Welcome to my profile! I am passionate about Programming, Developement, Artifici
 ### ⚡ About Me
 * **Pronouns:** She/Her
 * **Fun Fact:** I love building things—whether it's writing clean code or putting together DIY projects around the house.
+https://leetcode.com/u/anjipandeydixit/
+https://olympus.mygreatlearning.com/eportfolio
